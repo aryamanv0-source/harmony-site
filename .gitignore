@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+public/D272546E-EC67-4C74-A1E3-CFC77FC214CB.MP4
 
 # debug
 npm-debug.log*
